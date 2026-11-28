@@ -1,0 +1,10 @@
+profiles:
+  default:
+    fqbn: 
+    platforms:
+      - platform: arduino:zephyr
+    libraries:
+      - ArduinoGraphics (1.1.5)
+      - SE_EEPROM (1.0.1)
+
+default_profile: default
